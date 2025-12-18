@@ -1,0 +1,84 @@
+body {
+    background-color:rgb(49, 43, 43);
+}
+
+#up {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 50px;
+    text-align: center;
+    background-image: linear-gradient(to left, violet, indigo, blue, green, yellow, orange, red);   -webkit-background-clip: text;
+  color: transparent;
+    
+}
+
+.heading {
+    text-align: center;
+    background-color: rgb(167, 156, 156);
+    border: 5px solid rgb(156, 55, 156);
+}
+
+
+.sebtitleimages {
+    text-align:left;
+}
+
+.seb {
+    margin-left: 300px;
+    height: 500px;
+    width: 250px;
+     background-image: linear-gradient(to left, violet, indigo, blue, green, yellow, orange, red);
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+}
+
+
+button {
+    height: 50px;
+    width: 50px;
+    background-color: rgb(214, 208, 199);
+    margin-left: 100px;
+    transition:all 0.2s;
+}
+
+button:hover {   
+    border-radius:25px;
+    background-color: rgb(102, 164, 199);
+}
+
+.noahtitleimages {
+    text-align:right;
+}
+
+.noah {
+    /* margin-right: 100px; */
+    height: 500px;
+    width: 500px;
+     background-image: linear-gradient(to left, violet, indigo, blue, green, yellow, orange, red);
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+}
+
+#image {
+           display: none;
+        }
+
+#image1 {
+           display: none;
+        }
+
+
+#image2 {
+           display: none;
+        }
+
+#image3 {
+           display: none;
+        }
+
+
+
+
+.photos {
+    gap:500px;
+    display:flex;
+}

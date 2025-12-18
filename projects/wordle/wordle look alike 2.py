@@ -1,5 +1,5 @@
 #import requests
-#word = requests.get('https://random-word-api.herokuapp.com/word?length=5')
+#word = requests.get('https://random-word-api.vercel.app/api?words=200&length=5')
 
 
 import random
@@ -62,6 +62,10 @@ while turn < 7:
 
         else:
             guess[turn] = guess[turn] + Back.RED + uinp[i] + Style.RESET_ALL
+
+        if uinp == answer:
+             gameover == True 
+
         
 
     turn += 1

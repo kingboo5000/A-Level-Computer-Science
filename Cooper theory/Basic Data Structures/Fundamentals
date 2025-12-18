@@ -1,0 +1,30 @@
+##Linked List - made with square brackets
+scoresList = [10,23,654,87,94]
+#link lists can be appended
+scoresList.append(58) #This means that lists are dynamic as numbers can be added on 
+scoresList[0] = 101 # This measns that lists are mutable as the original number is changable
+scoresList.append('apple') #This means that lists are Heterogenous
+
+
+##Tuple - made with normal brackets
+scoresTuple = (10,23,654,87,94,'apple')
+#Tuples are static
+#Tuples are imutable
+#Tuples are Heterogenous
+#Tuples are 
+
+
+#Arrays - not normally supported on python, great for number processing
+import numpy #function required for arrays in python
+scoresArray = numpy.array([10,23,654,87,94,'apple']) # - normal brackets then square brackets
+scoresArray[0] = 101 #Arrays are mutable
+#arrays are normally not Hetrogenous
+#arrays are 
+
+
+#dictionaries
+studentDetails = {
+    'firstName' :'Bruce',
+    'Surname' : 'Wayne',
+    'year' : 11
+}
